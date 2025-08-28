@@ -1,0 +1,10 @@
+app.use(urlencoded)
+
+app.use(cors({
+
+ explore about cors 
+
+}))
+mongoose schema / model  --explore
+
+cypto package for verification token!!
